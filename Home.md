@@ -13,4 +13,4 @@ Development of a REST API with Java and Spring Boot
   - [Swagger](http://ec2-54-149-54-94.us-west-2.compute.amazonaws.com/swagger-ui.html)
 
 - It can also be tested by postman. Postman json file below:
-  - [postman.json](https://www.jonathanoliveira.com.br/docs/customer-crud/customer-crud.postman_collection.json)
+  - [customer-crud.postman_collection.json](https://www.jonathanoliveira.com.br/docs/customer-crud/customer-crud.postman_collection.json)
